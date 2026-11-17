@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "source": "Tarefa ChatGPT — Monitorizar campanhas pneus",
-  "last_completed_at": "2026-11-13T09:44:33.685Z",
-  "last_result": "no_changes",
+  "last_completed_at": "2026-11-17T09:55:59.896Z",
+  "last_result": "supabase_insert_confirmed",
   "last_write_at": "2026-10-28T12:56:40Z",
-  "write_status": "no_changes",
-  "campaigns_added": 0,
+  "write_status": "supabase_success",
+  "campaigns_added": 1,
   "campaigns_updated": 0,
-  "note": "Pesquisa ONLINE nova 13/11/2026: catálogo GitHub main com 48 candidatas, comparado com public.campaigns Supabase. Nenhuma campanha nova distinta e suficientemente documentada; sem inserções nem alterações ao catálogo. Consultados Michelin (Outono e Euromaster), Continental (ContiService e Euromaster), Bridgestone (portal promoções), Goodyear (hub Portugal), Hankook/Confortauto, Sailun/Confortauto, Norauto (Black Days Continental e descontos Prevensys), Feu Vert (site e catálogo Michelin/Continental), Confortauto, Euromaster, Vulco (pesquisa exploratória), Pirelli (pesquisa exploratória). Feu Vert Michelin e Continental: catálogo de pneus acessível com etiquetas até 100 EUR; páginas de condições legais 7500 e 7339 inacessíveis por cache miss, sem confirmar datas nem relação Michelin Outono. Outras combinações não verificadas exaustivamente. Registos Feu Vert já existentes, não duplicados; nenhuma decisão humana alterada. Estado desta execução gravado sem alterações de campanhas."
+  "note": "Pesquisa online nova 17/11/2026: Santogal Mês do Pneu 2026, publicada no site Santogal em 04/11, desconto mínimo 20% em 11 marcas e check-up gratuito até 30/11. Data exata de início não confirmada. Campanha multimarca distinta, inserida e relida em public.campaigns com pending e [Importação alternativa MarketScope]. Catálogo GitHub com 48 campanhas, inalterado. Feu Vert Michelin 7500 e Continental 7339: URLs específicos inacessíveis (cache miss), candidatas já existentes, sem duplicação; site catálogo Feu Vert acessível. Pesquisados Michelin nacional/Confortauto, Continental ContiService/Euromaster/Norauto, Goodyear nacional/Vulco, Hankook/Confortauto, Sailun/Confortauto, Yokohama/Confortauto, Pirelli Carpneu, Bridgestone, Feu Vert e Santogal. Sem confirmação documental adicional das duas Feu Vert. Cobertura exploratória não exaustiva. Nenhuma decisão humana alterada."
 }
