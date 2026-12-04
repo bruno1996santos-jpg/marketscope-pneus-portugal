@@ -22,7 +22,7 @@ function retailerGroups(raw){
  if(/falken partner|ab tyres/.test(t))add('Falken Partner');
  if(/soledad/.test(t))add('Grupo Soledad');
  if(/bras\s*&\s*filho/.test(t))add('Brás & Filho');
- if(/concessionari/.test(t))add('Concessionários');
+ if(/concessionari|\bsantogal\b/.test(t))add('Concessionários');
  if(/retalho geral|oficinas aderentes|pontos de venda|rede aderente|oficinas participantes|rede nacional/.test(t)){
   // Um canal geral explícito pode coexistir com uma rede específica.
   if(/retalho geral|outras oficinas|pontos de venda em portugal|pontos de venda aderentes em portugal|^oficinas aderentes$|^oficinas aderentes — retalho geral$/.test(t))add('Retalho geral / oficinas aderentes');
