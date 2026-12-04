@@ -1120,7 +1120,7 @@
     },
     {
       "candidate_id": "CONTINENTAL-VERAO-2026-0701-0724",
-      "titulo": "Continental — Promoção Pneus Continental Verão 2026",
+      "titulo": "Continental — Festival de Prémios Verão 2026",
       "marca_sugerida": "Continental",
       "retalhista_sugerido": "Pontos de venda aderentes; ContiService e Carpneu",
       "data_inicio": "2026-07-01",
@@ -1130,14 +1130,14 @@
         "https://carpneu.net/campanha-continental-14/"
       ],
       "mecanicas_sugeridas": [
-        "Compra e montagem de 2 ou 4 pneus Continental de jante 17 polegadas ou superior",
+        "Compra de 2 ou 4 pneus Continental de jante 17 polegadas ou superior",
         "Registo da fatura até 29/07/2026 na plataforma promocional Continental",
         "Seleção de voucher após validação"
       ],
       "numero_pneus": "2 ou 4",
       "jante_dimensao": "17 polegadas ou superior",
       "modelos_abrangidos": "Pneus Continental para ligeiros; modelos específicos por confirmar",
-      "oferta_sugerida": "Vouchers Galp, Fnac, Miio, Pingo Doce ou Decathlon até 100 €",
+      "oferta_sugerida": "Vouchers Pingo Doce, Decathlon, Fnac, Miio ou combustível até 100 €",
       "valores_detetados": [
         "30€",
         "40€",
@@ -1150,7 +1150,7 @@
       "valor_maximo": 100,
       "ambito": "Portugal; pontos de venda aderentes",
       "publico_alvo": "Consumidor final de pneus ligeiros",
-      "notas": "Campanha histórica terminada. Jante 17: 2 pneus=30€, 4=60€; 18-19: 2=40€,4=80€; >=20: 2=50€,4=100€. ContiService confirma período 01-24/07/2026, registo até 29/07 e limite global de 35.000€ em participações. Carpneu confirma escalões. Regulamento integral e modelos específicos por confirmar. Não duplicar com campanhas Continental março/outubro.",
+      "notas": "Campanha histórica terminada. Jante 17: 2 pneus=30€, 4=60€; 18-19: 2=40€,4=80€; >=20: 2=50€,4=100€. ContiService confirma período 01-24/07/2026, registo até 29/07 e limite global de 35.000€ em participações. Carpneu confirma escalões. Regulamento integral e modelos específicos por confirmar. Não duplicar com campanhas Continental março/outubro. Cartaz oficial Continental fornecido pelo utilizador confirma escalões, datas, registo até 29/07/2026 e limite global de 35.000 € em vouchers. Exclusiva a particulares; exclui frotas, renting e veículos de empresas. Possível encerramento antecipado. Montagem obrigatória não indicada no cartaz.",
       "publicador": "ContiService (rede apoiada pela Continental); Carpneu",
       "estado_validacao": "Pendente de validação"
     },
