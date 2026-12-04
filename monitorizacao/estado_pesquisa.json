@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "source": "Tarefa ChatGPT — Monitorizar campanhas pneus",
-  "last_completed_at": "2026-11-26 15:21:53.090532+00",
+  "last_completed_at": "2026-12-04T11:29:47.172Z",
   "last_result": "supabase_insert_confirmed",
-  "last_write_at": "2026-11-26 15:21:53.090532+00",
+  "last_write_at": "2026-12-04T11:29:47.172Z",
   "write_status": "supabase_success",
-  "campaigns_added": 1,
+  "campaigns_added": 2,
   "campaigns_updated": 0,
-  "note": "Pesquisa online de 26/11/2026, cobertura parcial. Brás & Filho Black Friday inserida e relida no Supabase como pending. Catálogo GitHub inalterado. Feu Vert páginas abertas parcialmente, pesquisa de condições não concluída. Santogal e Hankook Confortauto existentes. Divergência Vulco 21/12 vs 31/12. Nenhuma aprovação alterada."
+  "note": "Pesquisa online aberta com cobertura parcial: Continental ContiService cabaz Natal 01–31/12 e Norauto Prevensys 01–15/12 até 80 EUR inseridas e relidas pending. GitHub catálogo 48 inalterado. Goodyear Vulco e Brás & Filho documentados; Carpneu Pirelli pista sem datas. Feu Vert homepage recuperada, regulamentos 7500 e 7339 inacessíveis. Pesquisa exploratória restantes marcas/redes sem cobertura individual exaustiva. Nenhuma aprovação alterada."
 }
