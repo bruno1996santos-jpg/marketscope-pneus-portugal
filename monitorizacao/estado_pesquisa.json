@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "source": "Tarefa ChatGPT — Monitorizar campanhas pneus",
-  "last_completed_at": "2026-12-04T11:29:47.172Z",
+  "last_completed_at": "2026-12-05T09:59:28.846Z",
   "last_result": "supabase_insert_confirmed",
-  "last_write_at": "2026-12-04T11:29:47.172Z",
+  "last_write_at": "2026-12-05T09:59:28.846Z",
   "write_status": "supabase_success",
-  "campaigns_added": 2,
+  "campaigns_added": 10,
   "campaigns_updated": 0,
-  "note": "Pesquisa online aberta com cobertura parcial: Continental ContiService cabaz Natal 01–31/12 e Norauto Prevensys 01–15/12 até 80 EUR inseridas e relidas pending. GitHub catálogo 48 inalterado. Goodyear Vulco e Brás & Filho documentados; Carpneu Pirelli pista sem datas. Feu Vert homepage recuperada, regulamentos 7500 e 7339 inacessíveis. Pesquisa exploratória restantes marcas/redes sem cobertura individual exaustiva. Nenhuma aprovação alterada."
+  "note": "Pesquisa online aberta de 2026 com cobertura parcial. Catálogo GitHub main (48) e Supabase (68 antes da inserção) comparados. 10 candidatas novas inseridas e relidas pending no Supabase com marcador de importação alternativa: MICHELIN-BRAS-FILHO-NATAL-2026, FEUVERT-HANKOOK-FOLHETO-NATAL-2026, FEUVERT-MICHELIN-FOLHETO-NATAL-2026, PIRELLI-CARPNEU-DESCONTO-NOV-DEZ-2026, MICHELIN-SOLEDAD-PRIMAVERA-2026, MICHELIN-SOLEDAD-FIM-ANO-2026, RODI-COVIPNEUS-OKTOBER-2026, PIRELLI-RODI-COVIPNEUS-COMBUSTIVEL-2026, CONTINENTAL-CONFORTAUTO-VALE-COMBUSTIVEL-2026, MABOR-CARPNEU-TAPA-SOL-2026. Catálogo GitHub sem alterações. Feu Vert: os regulamentos 7500 e 7339 estavam inacessíveis; o folheto de Natal anuncia descontos diretos Michelin e Hankook, com duração específica por confirmar. A Michelin nacional de Outono coincide nas datas com 7500 e abrange CrossClimate/Alpin; o catálogo Feu Vert também associa o selo de 100 € a gamas de verão, pelo que a identidade das campanhas continua por confirmar. Goodyear Vulco: bases até 21/12, página inicial anuncia 31/12. Bridgestone: versão atual da fonte oficial termina a 31/10, First Stop refere 15/10. Confortauto: a página Michelin mistura 80 € com 100 €, usado o regulamento Michelin Soledad; a página Continental remete para bases Sailun. Pirelli: a fonte Marcolino e o anúncio Carpneu de outubro corroboram a campanha já listada; a edição Carpneu até 05/12 tem escalões para 2 e 4 pneus. Nenhum estado de revisão existente foi alterado."
 }
